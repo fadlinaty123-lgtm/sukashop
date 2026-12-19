@@ -1,0 +1,115 @@
+/* GLOBAL */
+body {
+font-family: Arial, sans-serif;
+margin: 20px;
+background-color: #f5f5f5;
+}
+
+/* HEADER */
+.header {
+border: 1px solid #333;
+padding: 20px;
+background-color: white;
+}
+
+.logo {
+float: left;
+margin: 0;
+}
+
+.menu {
+float: right;
+list-style: none;
+margin: 0;
+}
+
+.menu li {
+display: inline-block;
+margin-left: 20px;
+}
+
+/* CLEAR FLOAT HEADER */
+.header::after {
+content: "";
+display: block;
+clear: both;
+}
+
+/* BANNER */
+.banner {
+background-color: #ddd;
+height: 200px;
+margin: 20px 0;
+border: 2px solid #aaa;
+padding: 10px;
+box-sizing: border-box;
+text-align: center;
+}
+
+/* SIDEBAR */
+.sidebar {
+width: 20%;
+float: left;
+border: 1px solid #666;
+padding: 10px;
+box-sizing: border-box;
+background-color: white;
+}
+
+/* PRODUK */
+.content {
+width: 75%;
+float: right;
+}
+
+.product {
+width: 22%;
+float: left;
+margin-right: 2%;
+border: 1px solid #333;
+padding: 15px;
+box-sizing: border-box;
+background-color: white;
+transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.product:hover {
+box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* FOOTER */
+.footer {
+clear: both;
+margin-top: 20px;
+padding: 15px;
+background-color: #eee;
+text-align: center;
+border: 1px solid #999;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+.sidebar,
+.content {
+width: 100%;
+float: none;
+}
+
+.product {
+width: 48%;
+margin: 1%;
+}
+
+.menu {
+float: none;
+padding: 0;
+}
+}
+
+@media (max-width: 480px) {
+.product {
+width: 100%;
+margin: 10px 0;
+}
+}
