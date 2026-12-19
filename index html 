@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SukaShop - Toko Online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+<h2 class="logo">SukaShop</h2>
+<ul class="menu">
+<li>Home</li>
+<li>Produk</li>
+<li>About</li>
+</ul>
+</header>
+
+<section class="banner">
+<h1>Selamat Datang di SukaShop</h1>
+<p>Temukan produk favoritmu di sini!</p>
+</section>
+
+<div class="sidebar">
+<h3>Kategori</h3>
+<p>Elektronik</p>
+<p>Pakaian</p>
+<p>Aksesoris</p>
+</div>
+
+<div class="content">
+<h2>Produk Kami</h2>
+
+<div class="product">
+<h3>Produk 1</h3>
+<p>Harga: Rp50.000</p>
+<button onclick="beliProduk('Produk 1')">Beli</button>
+</div>
+
+<div class="product">
+<h3>Produk 2</h3>
+<p>Harga: Rp75.000</p>
+<button onclick="beliProduk('Produk 2')">Beli</button>
+</div>
+
+<div class="product">
+<h3>Produk 3</h3>
+<p>Harga: Rp100.000</p>
+<button onclick="beliProduk('Produk 3')">Beli</button>
+</div>
+
+<div class="product">
+<h3>Produk 4</h3>
+<p>Harga: Rp125.000</p>
+<button onclick="beliProduk('Produk 4')">Beli</button>
+</div>
+</div>
+
+<footer class="footer">
+<p>Copyright 2026 SukaShop</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
